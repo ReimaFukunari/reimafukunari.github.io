@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reima Fukunari Portfolio</title>
+<meta name="description" content="Reima Fukunari, UC Irvine engineering student (intended Mechanical Engineering). Projects in CAD, robotics, construction and data analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800;900&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="me" href="#top"><span class="mark" aria-hidden="true">RF</span>Reima Fukunari</a>
+  <div class="links">
+    <a href="#work">Projects</a>
+    <a href="#journey">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="pill" href="Reima_Fukunari_MechE_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </div>
+</div></nav>
+
+<header id="top" class="hero"><div class="wrap">
+  <div class="intro">
+    <p class="hi">Engineering student, UC Irvine</p>
+    <h1>Reima Fukunari</h1>
+    <p class="tagline">I design it in CAD, then I build it.</p>
+    <p class="lede">Second-year engineering student at UC Irvine, pursuing Mechanical Engineering. My work spans SolidWorks design, hands-on fabrication and data analysis, from a campus sign I designed and installed to a 1 lb combat robot.</p>
+    <div class="btns">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn" href="Reima_Fukunari_MechE_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" href="https://www.linkedin.com/in/reima-fukunari-a59603388/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <dl class="facts">
+      <div><dt>GPA</dt><dd>3.8</dd></div>
+      <div><dt>Graduating</dt><dd>June 2029</dd></div>
+      <div><dt>Languages</dt><dd>English, Japanese</dd></div>
+    </dl>
+  </div>
+
+  <figure class="detail">
+    <div class="frame"><img src="images/headshot.jpg" alt="Headshot of Reima Fukunari"></div>
+  </figure>
+</div></header>
+
+<section class="now"><div class="wrap">
+  <h2>Currently</h2>
+  <ul>
+    <li><b>Designing</b> the chassis and weapon of a 1 lb combat robot</li>
+    <li><b>Keeping</b> the parts list on track for UCI Solar Car</li>
+    <li><b>Looking</b> for a Summer 2027 engineering internship</li>
+  </ul>
+</div></section>
+
+<section id="work" class="band"><div class="wrap">
+  <div class="head">
+    <div><h2>Projects</h2><p>Each project below has the key points up front. Open the full write-up for the details and more photos.</p></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="journey" class="band alt"><div class="wrap two">
+  <div class="sticky">
+    <h2>Experience</h2>
+    <p>Experience and milestones, newest first. Items with an arrow open the project.</p>
+  </div>
+  <ol class="timeline" id="timeline"></ol>
+</div></section>
+
+<section id="about" class="band"><div class="wrap">
+  <div class="about">
+    <div class="story">
+      <h2>About me</h2>
+      <p>I'm a second-year engineering student at UC Irvine, pursuing Mechanical Engineering. I'm most interested in mechanical design, manufacturing, automotive systems and renewable energy.</p>
+      <p>CAD is my favorite part of any project. It's where I work out how the parts fit and hold up before anything gets built, and I like seeing a model turn into something real.</p>
+      <p>I was educated in both Japanese and American schools, so I'm fully bilingual. I also coach youth soccer in Japanese at Lezele Football Club in Irvine.</p>
+    </div>
+    <dl class="quick">
+      <div><dt>Education</dt><dd>UC Irvine, Engineering<br><span>Intended Mechanical Engineering, June 2029</span></dd></div>
+      <div><dt>Focus</dt><dd>Mechanical design, manufacturing, CAD</dd></div>
+      <div><dt>Location</dt><dd>Irvine, California</dd></div>
+      <div><dt>Outside engineering</dt><dd>Soccer, violin, hiking, drawing</dd></div>
+    </dl>
+  </div>
+  <div class="skillrow" id="skills"></div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div>
+    <h2>Get in touch</h2>
+    <p>I'm looking for a Summer 2027 internship in mechanical design, manufacturing, test or construction. Available from mid-June 2027.</p>
+  </div>
+  <div class="contact">
+    <div class="row"><span>Email</span><a href="mailto:rfukunari@gmail.com">rfukunari@gmail.com</a><button type="button" id="copy" class="copy">Copy</button></div>
+    <div class="row"><span>LinkedIn</span><a href="https://www.linkedin.com/in/reima-fukunari-a59603388/" target="_blank" rel="noopener">reima-fukunari</a></div>
+    <div class="row"><span>Resume</span><a href="Reima_Fukunari_MechE_Resume.pdf" target="_blank" rel="noopener">View PDF</a></div>
+    <div class="row"><span>Based in</span><b>Irvine, California</b></div>
+  </div>
+  <p class="foot">&copy; 2026 Reima Fukunari</p>
+</div></footer>
+
+<dialog id="drawer" aria-labelledby="d-title">
+  <div class="sheet">
+    <div class="sheet-top">
+      <button type="button" class="nav-btn" id="d-prev" aria-label="Previous project">&#8592;</button>
+      <span id="d-count"></span>
+      <button type="button" class="nav-btn" id="d-next" aria-label="Next project">&#8594;</button>
+      <button type="button" class="close" id="d-close" aria-label="Close">Close</button>
+    </div>
+    <div id="d-body"></div>
+  </div>
+</dialog>
+
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
