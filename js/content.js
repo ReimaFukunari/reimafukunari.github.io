@@ -139,7 +139,7 @@ window.SITE = {
       coverFit: "cover",
       tags: ["Operations", "Teamwork"],
       when: "Oct 2026 to now",
-      role: "Operations member",
+      role: "Operations coordinator",
       team: "3 subteams",
       tools: "BOM, procurement",
       highlights: ["Maintain the BOM across the electrical, mechanical and aerodynamics subteams", "Track part orders against the build schedule and flag delays early"],
@@ -160,7 +160,7 @@ window.SITE = {
   /* ---------- Experience timeline (newest first) ---------- */
   TIMELINE: [
     { when: "Nov 2026", what: "Interdistrict Transportation Competition", detail: "5th of 26 teams.", link: "transit" },
-    { when: "Oct 2026", what: "UCI Solar Car", detail: "Operations member: BOM and procurement.", link: "solar" },
+    { when: "Oct 2026", what: "UCI Solar Car", detail: "Operations coordinator: BOM and procurement.", link: "solar" },
     { when: "Oct 2026", what: "ACE Robotics", detail: "Lightweight Subteam: designing a 1 lb combat robot.", link: "robot" },
     { when: "Mar 2026", what: "Breathe CA (MATLAB)", detail: "ENGRMAE 10 team project.", link: "air" },
     { when: "Jan 2026", what: "Lezele Football Club", detail: "Youth program development. Grew participation 25% and coach youth soccer in Japanese." },
